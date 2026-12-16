@@ -1,9 +1,9 @@
 cask "courageux" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.101.63"
-  sha256 arm:   "c883f0bc39661af4e8827a171c568a5fcb23d5343bb968e041765253a9992791",
-         intel: "7c07daf97aea4e0a5afdaba77e98a32d9bdc7c3b18df50db40ea45f669e4cc09"
+  version "1.101.66"
+  sha256 arm:   "05d11a7e9f9aca8e2dc788901dc2cc3ea9b9c9fa891ca3cfc394378f6527e762",
+         intel: "0db52a7fd633880d80923e8ebe0ca0cf6d3baa8ba3bbf309bbd3902f52db5626"
 
   # Update these two lines with your repository details
   url "https://github.com/chakujitsu/courage-tap/releases/download/v#{version}/Brave-Browser-#{arch}.dmg"
